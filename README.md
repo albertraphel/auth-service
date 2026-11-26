@@ -12,4 +12,8 @@ The service must not directly access tables belonging to Customer,
 Order, Inventory, Payment or any other microservice.
 
 Database schema changes are managed through versioned migrations.
-See US-012.
+
+Flyway applies versioned SQL migrations from
+`src/main/resources/db/migration` before Hibernate validates the schema. See
+the database migration strategy documented in the platform-infrastructure
+repository.
